@@ -1,7 +1,7 @@
 ## Hi there, I'm Ugochukwu (he/him) 👋
 
 <p align="center">
-  <a href="https://maxugoski.github.io/wordpress-portfolio/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-ffc107.svg?&style=for-the-badge&logo=html5&logoColor=black" /></a>
+  <a href="https://maxugoski.github.io/Portfolio/" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-ffc107.svg?&style=for-the-badge&logo=html5&logoColor=black" /></a>
   <a href="https://youtube.com/@maxugoski?si=Wji7Ch9uRIoiRfvH" target="_blank"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://x.com/whoisugoski" target="_blank"><img alt="X" src="https://img.shields.io/badge/extwitter-%23000000.svg?&style=for-the-badge&logo=X&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ugochukwu-ogoke-212508177?" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>

@@ -71,7 +71,7 @@ Here is a highlight of a few notable projects of mine:
       <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/chshersh/github-tui?style=flat-square&labelColor=343b41"/></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/Maxugoski/AllmaxExp"><b>✨ Allmax Exp Theme</b></a> — A professional media company WordPress theme. Clean, modern, and optimized for media organizations.</td>
+      <td><a href="https://github.com/Maxugoski/AllmaxExp"><b>✨ Allmax Exp Theme</b></a> — A professional WordPress theme. Clean, modern, and optimized for media organizations.</td>
       <td> <img alt="php" src="https://img.shields.io/badge/php-black?style=flat-square&logo=php&logoColor=%23FFFFFF" /></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/AllmaxExp"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/Maxugoski/AllmaxExp"/></td>

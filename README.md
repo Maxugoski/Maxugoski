@@ -49,8 +49,8 @@ Here is a highlight of a few notable projects of mine:
       </td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/LMS"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/Maxugoski/LMS?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Maxugoski/LMS?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Maxugoski/LMS?style=flat-square&labelColor=343b41"/></td>
     </tr>
      <tr>
       <td><a href="https://culturedballers.vercel.app/"><b> ⚽ Cultured Ballers</b></a> — Football Academy dedicated to developing well-rounded athletes who excel in soccer while embodying the values of discipline, respect, and cultural awareness. </td>
@@ -58,8 +58,8 @@ Here is a highlight of a few notable projects of mine:
       </td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/culturedballers"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/Maxugoski/culturedballers"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Maxugoski/culturedballers?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Maxugoski/culturedballers?style=flat-square&labelColor=343b41"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/Maxugoski/wordwise-ai"><b>🌒 Wordwise AI</b></a> — A chat-like prompt box WordPress plugin for ad-hoc content generation.</td>
@@ -67,16 +67,16 @@ Here is a highlight of a few notable projects of mine:
       </td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/wordwise-ai"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/Maxugoski/wordwise-ai"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/chshersh/github-tui?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Maxugoski/wordwise-ai?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Maxugoski/wordwise-ai?style=flat-square&labelColor=343b41"/></td>
     </tr>
     <tr>
       <td><a href="https://github.com/Maxugoski/AllmaxExp"><b>✨ Allmax Exp Theme</b></a> — A professional WordPress theme. Clean, modern, and optimized for media organizations.</td>
       <td> <img alt="php" src="https://img.shields.io/badge/php-black?style=flat-square&logo=php&logoColor=%23FFFFFF" /></td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/AllmaxExp"/></td>
       <td><img alt="Forks" src="https://img.shields.io/github/forks/Maxugoski/AllmaxExp"/></td>
-      <td><img alt="Issues" src="https://img.shields.io/github/issues/haskell-beginners-2022/course-plan?style=flat-square&labelColor=343b41"/></td>
-      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/chshersh/zbg?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Issues" src="https://img.shields.io/github/issues/Maxugoski/AllmaxExp?style=flat-square&labelColor=343b41"/></td>
+      <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/Maxugoski/AllmaxExp?style=flat-square&labelColor=343b41"/></td>
     </tr>
     
   </tbody>

@@ -112,7 +112,7 @@ You can also find me on other social media:
 
 
 
-# My Projects as an AI Video & Image Prompt Engineer 🤖
+# My AI Video & Image Projects 🤖
 
 I’m also an AI Prompt Engineer specializing in creating high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like Nano Banana, Grok Imagine, Midjourney, DALL·E, Runway Gen-2, Pika Labs, and Stable Diffusion, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
 
@@ -138,14 +138,6 @@ Used Adobe After Effects for complex compositing, lip-syncing, VFX, and color gr
 Integrated AI-generated soundtracks and voiceovers for emotional impact.
 This project demonstrates my ability to combine emerging AI tech with professional video editing skills.
 
-<!--[Latest Post 👉](https://waylonwalker.com/latest)
-
-<details>
- <summary><strong>other favorite posts</strong></summary>
- <a href="https://waylonwalker.com/blog/eight-years-cat/"><img width="400" src="https://images.waylonwalker.com/eight-years-cat-og.png?raw=true"></a>
- <a href="https://waylonwalker.com/blog/what-are-github-actions/"><img width="400" src="https://images.waylonwalker.com/what-are-github-actions-og.png?raw=true"></a>
- 
-</details> -->
 
 💌 Follow my animation series on TikTok [Wahala & Vibez](https://www.tiktok.com/@wahala_vibez?_r=1&_t=ZS-93gFYas8ZC0)
  

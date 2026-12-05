@@ -44,7 +44,7 @@ Here is a highlight of a few notable projects of mine:
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://learn.altramax.org"><b>👩‍🏫 Altramax Learn</b></a> — A learning management platform built with React and JavaScript, enabling educators to publish courses and learners to discover, enrol in and access online learning content.</td>
+      <td><a href="https://lms-frontend-omega-rust.vercel.app/"><b>👩‍🏫 Altramax Learn</b></a> — A learning management platform built with React and JavaScript, enabling educators to publish courses and learners to discover, enrol in and access online learning content.</td>
       <td><img alt="Javascript" src="https://img.shields.io/badge/Javascript-blue?style=flat-square&logo=javascript" /> <img alt="React" src="https://img.shields.io/badge/ReactJs-blue?style=flat-square&logo=react&logoColor=%23ffff" />
       </td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/LMS"/></td>

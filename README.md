@@ -8,7 +8,7 @@
   <a href="https://github.com/sponsors/Maxugoski" target="_blank"><img alt="GitHub sponsorship" src="https://img.shields.io/badge/Sponsor-171515?&style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-I'm a Software Engineer, designer, and digital ethicist passionate about building technology that serves humanity. With over six years of experience in web development and design, I have created e-learning platforms, advocacy websites, and digital tools that blend creativity with conscience. All opinions are my own.
+I'm a Software Engineer, designer, and digital ethicist passionate about building technology that serves humanity. With over six years of experience in web development and design, I have created e-learning platforms, advocacy websites, and digital tools that blend creativity with conscience  using JavaScript, React, PHP, SQL and REST APIs. All opinions are my own.
 
 
 <!--I was a member of [the Haskell Core Libraries Committee][clc] in 2023.
@@ -19,7 +19,7 @@ Check out my free [Haskell Course for complete beginners][haskell-course]!
 [clc]: https://github.com/haskell/core-libraries-committee
 [haskell-course]: https://github.com/haskell-beginners-2022/course-plan -->
 
-### My work
+### My work beyond Software Engineering
 
 I do all kinds of work to help people get started with Tech as easier as possible:
 
@@ -44,7 +44,7 @@ Here is a highlight of a few notable projects of mine:
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://learn.altramax.org"><b>👩‍🏫 Altramax Learn</b></a> — an LMS platform for educators to upload courses and student's enroll to learn</td>
+      <td><a href="https://learn.altramax.org"><b>👩‍🏫 Altramax Learn</b></a> — A learning management platform built with React and JavaScript, enabling educators to publish courses and learners to discover, enrol in and access online learning content.</td>
       <td><img alt="Javascript" src="https://img.shields.io/badge/Javascript-blue?style=flat-square&logo=javascript" /> <img alt="React" src="https://img.shields.io/badge/ReactJs-blue?style=flat-square&logo=react&logoColor=%23ffff" />
       </td>
       <td><img alt="Stars" src="https://img.shields.io/github/stars/Maxugoski/LMS"/></td>
@@ -112,9 +112,9 @@ You can also find me on other social media:
 
 
 
-# My AI Video & Image Projects 🤖
+# 	AI Creative Projects 🤖
 
-I’m also an AI Prompt Engineer specializing in creating high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like Nano Banana, Grok Imagine, Midjourney, DALL·E, Runway Gen-2, Pika Labs, and Stable Diffusion, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
+I also create high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like Nano Banana, Grok Imagine, Midjourney, DALL·E, Runway Gen-2, Pika Labs, and Stable Diffusion, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
 
 
   ---

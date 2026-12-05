@@ -112,14 +112,15 @@ You can also find me on other social media:
 
 
 
-# 	AI Creative Projects 🤖
+# AI Creative Projects 🤖
 
 I also create high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like Nano Banana, Grok Imagine, Midjourney, DALL·E, Runway Gen-2, Pika Labs, and Stable Diffusion, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
 
+---
 
-  ---
- 
-[![Watch the video](https://img.youtube.com/vi/AMg-TIa03Bc/maxresdefault.jpg)](https://youtu.be/AMg-TIa03Bc)
+<a href="https://youtu.be/AMg-TIa03Bc">
+  <img src="https://img.youtube.com/vi/AMg-TIa03Bc/maxresdefault.jpg" alt="Watch the video" width="480" />
+</a>
 
 ### [Watch my animation on YouTube](https://youtu.be/AMg-TIa03Bc)
 

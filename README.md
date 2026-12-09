@@ -98,6 +98,7 @@ You can also find me on other social media:
   <img alt="php" src="https://img.shields.io/badge/php-black?style=flat-square&logo=php&logoColor=%23FFFFFF" />
   <img alt="Javascript" src="https://img.shields.io/badge/Javascript-blue?style=flat-square&logo=javascript" />
    <img alt="React" src="https://img.shields.io/badge/ReactJs-blue?style=flat-square&logo=react&logoColor=%23ffff" />
+   <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
    <img alt="wordpress" src="https://img.shields.io/badge/WordPress-blue?style=flat-square&logo=wordpress&logoColor=%23FFFFFF" />
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-black?style=flat-square&logo=mongodb&logoColor=%23FFFFFF" />
   <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />

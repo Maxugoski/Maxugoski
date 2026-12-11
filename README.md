@@ -119,7 +119,7 @@ You can also find me on other social media:
 
 
 
-
+<!--
 
 # AI Creative Projects 🤖
 
@@ -157,3 +157,4 @@ Prompt Engineering,
 Motion Graphics,
 Storyboard,
 Video Editing 
+-->

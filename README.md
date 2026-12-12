@@ -120,7 +120,7 @@ You can also find me on other social media:
 
 
 
-
+<!--
 # AI Creative Projects 🤖
 
 I also create high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like Nano Banana, Grok Imagine, Midjourney, DALL·E, Runway Gen-2, Pika Labs, and Stable Diffusion, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
@@ -154,6 +154,6 @@ This project demonstrates my ability to combine emerging AI tech with profession
 ## Skills and deliverables
 Animation,
 Prompt Engineering,
-Motion Graphics,
+Motion Graphics, -->
 Storyboard,
 Video Editing 

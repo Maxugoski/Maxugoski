@@ -11,10 +11,10 @@
   <a href="#experience"><kbd># experience</kbd></a>
   <a href="#highlights"><kbd># highlights</kbd></a>
   <a href="#open-source"><kbd># open-source</kbd></a>
-  <a href="#ai-media"><kbd># ai-media</kbd></a>
   <a href="#stack"><kbd># stack</kbd></a>
   <a href="#activity"><kbd># activity</kbd></a>
   <a href="#contact"><kbd># contact</kbd></a>
+  <a href="#ai-media"><kbd># ai-media</kbd></a>
 </p>
 
 I'm a Software Engineer, designer, and digital ethicist passionate about building technology that serves humanity. With over six years of experience in web development and design, I have created e-learning platforms, advocacy websites, and digital tools that blend creativity with conscience. Trained & Certified by UNITAR. All opinions are my own.
@@ -98,29 +98,6 @@ Portfolio: [maxugoski.github.io/Portfolio](https://maxugoski.github.io/Portfolio
 
 </details>
 
-<a id="ai-media"></a>
-
-### `#` ai-media — AI Video & Image Prompt Engineering 🤖
-
-I’m also an AI Prompt Engineer specializing in creating high-quality AI images, video sequences, animations, and brand-consistent digital assets. Using tools like **Nano Banana**, **Grok Imagine**, **Midjourney**, **DALL·E**, **Runway Gen-2**, **Pika Labs**, and **Stable Diffusion**, I craft cinematic visuals, advertising scenes, product renders, storyboards, and creative content for clients worldwide.
-
-[![Watch the video](https://img.youtube.com/vi/AMg-TIa03Bc/maxresdefault.jpg)](https://youtu.be/AMg-TIa03Bc)
-
-- 🎥 [**Watch my animation on YouTube**](https://youtu.be/AMg-TIa03Bc) · Tech, Advocacy and Philosophy on [**@maxugoski**](https://youtube.com/@maxugoski?si=Wji7Ch9uRIoiRfvH)
-- 💌 **My AI Animation Series — [Wahala & Vibez](https://www.tiktok.com/@wahala_vibez?_r=1&_t=ZS-93gFYas8ZC0):** Narrative-driven 3D animation series optimized for TikTok and Reels.
-
-<details>
-<summary><b>Production workflow &amp; deliverables</b></summary>
-
-<br>
-
-- **AI Generation:** Leveraged advanced image-to-video prompting to create consistent characters and dynamic environments.
-- **Post-Production:** Used Adobe After Effects for complex compositing, lip-syncing, VFX, and color grading to achieve a broadcast-quality look.
-- **Audio:** Integrated AI-generated soundtracks and voiceovers for emotional impact.
-- **Deliverables:** Animation, Prompt Engineering, Motion Graphics, Storyboard, Video Editing.
-
-</details>
-
 <a id="stack"></a>
 
 ### `#` stack
@@ -167,6 +144,28 @@ I’m also an AI Prompt Engineer specializing in creating high-quality AI images
 <p align="center">
   Also find me on <a href="https://x.com/whoisugoski">𝕏 (@whoisugoski)</a> · <a href="https://tiktok.com/@ugoski25">TikTok (@ugoski25)</a> · <a href="https://github.com/sponsors/Maxugoski"><img alt="GitHub sponsorship" src="https://img.shields.io/github/sponsors/Maxugoski?style=flat-square&labelColor=0e1116" /></a>
 </p>
+
+<a id="ai-media"></a>
+
+### `#` ai-media — AI Video & Image Prompt Engineering 🤖
+
+I craft AI images, video sequences, and 3D animations using **Nano Banana**, **Grok Imagine**, **Midjourney**, **DALL·E**, **Runway Gen-2**, **Pika Labs**, **Stable Diffusion**, and **Adobe After Effects**.
+
+<p align="center">
+  <a href="https://youtu.be/AMg-TIa03Bc"><img src="https://img.youtube.com/vi/AMg-TIa03Bc/maxresdefault.jpg" width="320" alt="Watch my animation on YouTube"></a>
+</p>
+
+- 🎥 [**Watch my animation on YouTube**](https://youtu.be/AMg-TIa03Bc) · 💌 [**Wahala & Vibez on TikTok**](https://www.tiktok.com/@wahala_vibez?_r=1&_t=ZS-93gFYas8ZC0)
+
+<details>
+<summary><b>Workflow &amp; deliverables</b></summary>
+
+<br>
+
+- **Process:** Image-to-video prompting for consistent characters, After Effects compositing/VFX/lip-syncing, and AI-generated soundtracks/voiceovers.
+- **Deliverables:** Animation, Prompt Engineering, Motion Graphics, Storyboard, Video Editing.
+
+</details>
 
 <details>
 <summary><b>How this README works</b></summary>

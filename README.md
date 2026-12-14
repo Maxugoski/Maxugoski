@@ -182,4 +182,11 @@ No JavaScript and no third-party card services. Each card is an SVG that animate
 
 Rebuild everything with `pip install -r scripts/requirements.txt && python scripts/build.py`.
 
-</details>
+💌 Follow my animation series on TikTok [Wahala & Vibez](https://www.tiktok.com/@wahala_vibez?_r=1&_t=ZS-93gFYas8ZC0)
+ 
+## Skills and deliverables
+Animation,
+Prompt Engineering,
+Motion Graphics, -->
+Storyboard,
+Video Editing 

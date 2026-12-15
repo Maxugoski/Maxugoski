@@ -147,7 +147,7 @@ Portfolio: [maxugoski.github.io/Portfolio](https://maxugoski.github.io/Portfolio
 
 <a id="ai-media"></a>
 
-### `#` ai-media — AI Video & Image Prompt Engineering 🤖
+### `#` ai-media — AI Video & Image Projects 🤖
 
 I craft AI images, video sequences, and 3D animations using **Nano Banana**, **Grok Imagine**, **Midjourney**, **DALL·E**, **Runway Gen-2**, **Pika Labs**, **Stable Diffusion**, and **Adobe After Effects**.
 

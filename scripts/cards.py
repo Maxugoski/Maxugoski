@@ -28,7 +28,7 @@ EXPERIENCE = [
     ("6+ Years", "cap", C["ice"], [("Ugochukwu ", "ui6", C["text"]), ("built ", "ui", C["body"]), ("Web & EdTech Platforms", "ui6", C["text"])],
      "Over six years in web development and design, creating e-learning platforms, advocacy websites, and digital tools with React, PHP, WordPress, Python, MongoDB, Docker, and Kubernetes.", None),
     ("EdTech", "arrow", C["online"], [("Ugochukwu ", "ui6", C["text"]), ("launched ", "ui", C["body"]), ("Altramax Learn ", "ui6", C["text"]), ("LMS platform", "ui", C["body"])],
-     "Designed and built an LMS platform for educators to upload courses and students to enroll and learn, alongside Cultured Ballers, Wordwise AI, and Allmax Exp Theme.", "WEB"),
+     "Designed and built an LMS platform for educators to upload courses and students to enroll and learn, alongside Artmine Marine, AltraEditor, and BenchEval.", "WEB"),
     ("Author", "arrow", C["glow"], [("Ugochukwu ", "ui6", C["text"]), ("published ", "ui", C["body"]), ("Ethics in Code", "ui6", C["glow"])],
      "Explores how software shapes human behavior, privacy, and justice — from The Software Engineer's Oath to The Moral Stack, redefining what it means to build technology responsibly.", "BOOK"),
     ("AI Media", "up", C["online"], [("Ugochukwu ", "ui6", C["text"]), ("produced ", "ui", C["body"]), ("Wahala & Vibez", "ui6", C["online"])],
@@ -37,7 +37,7 @@ EXPERIENCE = [
 
 
 def experience(W):
-    label = ("Journey log: 6+ years in web development and design. Built Altramax Learn LMS, Cultured Ballers, Wordwise AI, and Allmax Exp Theme. "
+    label = ("Journey log: 6+ years in web development and design. Built Altramax Learn LMS, Artmine Marine, AltraEditor, and BenchEval. "
              "Published Ethics in Code. Produced Wahala & Vibez 3D AI animation series.")
 
     def draw(s, H):
@@ -329,9 +329,9 @@ WORK_CARDS = {
     "work-altramax": dict(title="Altramax Learn", kicker="EdTech  LMS Platform", color=C["blue"], thumb="seats", link_icon="globe",
                           desc="An LMS platform for educators to upload courses and students to enroll and learn.",
                           foot=["JavaScript", "React", "LMS"]),
-    "work-culturedballers": dict(title="Cultured Ballers", kicker="Web  Football Academy", color=C["green"], thumb="mesh", link_icon="globe",
-                                 desc="Football Academy dedicated to developing well-rounded athletes who excel in soccer while embodying discipline, respect, and cultural awareness.",
-                                 foot=["JavaScript", "React", "Web"]),
+    "work-artminemarine": dict(title="Artmine Marine", kicker="Web  Marine Logistics & Offshore", color=C["green"], thumb="mesh", link_icon="globe",
+                                desc="Premier Nigerian marine logistics, engineering, and offshore support platform serving the Gulf of Guinea—vessel chartering, fleet, training, and marketplace.",
+                                foot=["Web", "Marine Logistics", "Offshore"]),
     "work-ethics": dict(title="Ethics in Code", kicker="Book  Digital Ethics", color=C["red"], thumb="scales", link_icon="shield",
                         desc="When code decides how people live, every keystroke becomes an ethical act. From The Software Engineer's Oath to The Moral Stack.",
                         foot=["Book", "Digital Ethics", "Amazon"]),

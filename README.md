@@ -68,20 +68,20 @@ Portfolio: [maxugoski.github.io/Portfolio](https://maxugoski.github.io/Portfolio
 
 ### `#` open-source
 
-<a href="https://github.com/Maxugoski/wordwise-ai">
+<a href="https://github.com/Maxugoski/AltraEditor">
   <picture>
-    <source media="(max-width: 640px)" srcset="./assets/oss-wordwise-featured-mobile.svg">
-    <img src="./assets/oss-wordwise-featured.svg" width="100%" alt="wordwise-ai: A chat-like prompt box WordPress plugin for ad-hoc content generation. Built with PHP and JavaScript.">
+    <source media="(max-width: 640px)" srcset="./assets/oss-altraeditor-featured-mobile.svg">
+    <img src="./assets/oss-altraeditor-featured.svg" width="100%" alt="AltraEditor: 100% client-side web video editor built as a privacy-first alternative to CapCut. Powered by Next.js 16 and React 19.">
   </picture>
 </a>
 
-[![Stars](https://img.shields.io/github/stars/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116&color=89aacc)](https://github.com/Maxugoski/wordwise-ai/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116&color=f4a97f)](https://github.com/Maxugoski/wordwise-ai/commits)
-[![Issues](https://img.shields.io/github/issues/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116&color=23a55a)](https://github.com/Maxugoski/wordwise-ai/issues)
+[![Stars](https://img.shields.io/github/stars/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=89aacc)](https://github.com/Maxugoski/AltraEditor/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=f4a97f)](https://github.com/Maxugoski/AltraEditor/commits)
+[![Issues](https://img.shields.io/github/issues/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=23a55a)](https://github.com/Maxugoski/AltraEditor/issues)
 
 <p align="center">
-  <a href="https://github.com/Maxugoski/wordwise-ai"><img src="./assets/oss-wordwise.svg" width="420" alt="Wordwise AI: chat-like prompt box WordPress plugin for ad-hoc content generation."></a>
-  <a href="https://github.com/Maxugoski/AllmaxExp"><img src="./assets/oss-allmax.svg" width="420" alt="Allmax Exp Theme: professional WordPress theme optimized for media organizations."></a>
+  <a href="https://github.com/Maxugoski/AltraEditor"><img src="./assets/oss-altraeditor.svg" width="420" alt="AltraEditor: 100% client-side web video editor built as a privacy-first alternative to CapCut."></a>
+  <a href="https://github.com/Maxugoski/bench-eval"><img src="./assets/oss-bencheval.svg" width="420" alt="BenchEval: simple-to-use, open-source LLM evaluation framework for unit testing LLM apps."></a>
 </p>
 
 <details>
@@ -93,8 +93,8 @@ Portfolio: [maxugoski.github.io/Portfolio](https://maxugoski.github.io/Portfolio
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | [**👩‍🏫 Altramax Learn**](https://learn.altramax.org) — LMS platform for educators and students | JavaScript, React | ![Stars](https://img.shields.io/github/stars/Maxugoski/LMS?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/LMS?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/LMS?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/LMS?style=flat-square&labelColor=0e1116) |
 | [**⚽ Cultured Ballers**](https://culturedballers.vercel.app/) — Football Academy web platform | JavaScript, React | ![Stars](https://img.shields.io/github/stars/Maxugoski/culturedballers?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/culturedballers?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/culturedballers?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/culturedballers?style=flat-square&labelColor=0e1116) |
-| [**🌒 Wordwise AI**](https://github.com/Maxugoski/wordwise-ai) — Chat-like prompt box WordPress plugin | PHP, JavaScript | ![Stars](https://img.shields.io/github/stars/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/wordwise-ai?style=flat-square&labelColor=0e1116) |
-| [**✨ Allmax Exp Theme**](https://github.com/Maxugoski/AllmaxExp) — WordPress theme for media organizations | PHP | ![Stars](https://img.shields.io/github/stars/Maxugoski/AllmaxExp?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/AllmaxExp?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/AllmaxExp?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/AllmaxExp?style=flat-square&labelColor=0e1116) |
+| [**🎬 AltraEditor**](https://github.com/Maxugoski/AltraEditor) — 100% client-side privacy-first web video editor | TypeScript | ![Stars](https://img.shields.io/github/stars/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116) |
+| [**🧪 BenchEval**](https://github.com/Maxugoski/bench-eval) — Open-source LLM evaluation framework | Python | ![Stars](https://img.shields.io/github/stars/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116) | ![Forks](https://img.shields.io/github/forks/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116) | ![Issues](https://img.shields.io/github/issues/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116) | ![PRs](https://img.shields.io/github/issues-pr/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116) |
 
 </details>
 

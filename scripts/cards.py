@@ -317,12 +317,12 @@ def embed(name, title, desc, color, thumb, foot, kicker, link_icon="branch", str
 
 
 OSS_CARDS = {
-    "oss-wordwise": dict(title="Wordwise AI", kicker="open source  WordPress Plugin", color=C["blue"], thumb="friday",
-                         desc="A chat-like prompt box WordPress plugin for ad-hoc content generation directly inside the editor.",
-                         foot=["PHP", "JavaScript", "WordPress"]),
-    "oss-allmax": dict(title="Allmax Exp Theme", kicker="open source  WordPress Theme", color=C["glow"], thumb="layers",
-                       desc="A professional WordPress theme. Clean, modern, and optimized for media organizations.",
-                       foot=["PHP", "WordPress", "Media"]),
+    "oss-altraeditor": dict(title="AltraEditor", kicker="open source  Web Video Editor", color=C["blue"], thumb="layers",
+                            desc="AltraStudio is a 100% client-side web video editor built as a privacy-first alternative to CapCut. Powered by Next.js 16, React 19.",
+                            foot=["TypeScript", "Next.js 16", "React 19"]),
+    "oss-bencheval": dict(title="BenchEval", kicker="open source  Apache-2.0", color=C["glow"], thumb="scales",
+                          desc="Simple-to-use LLM evaluation framework for evaluating large-language model systems — like Pytest for unit testing LLM apps.",
+                          foot=["Python", "LLM Eval", "Pytest-style"]),
 }
 
 WORK_CARDS = {
@@ -355,7 +355,7 @@ def review_demo(s, x, y, w, h):
     s.rect(x, y, w, 22, fill="#14181f")
     for i, c in enumerate(("#e5534b", "#e3b341", "#3fb950")):
         s.add(f'<circle cx="{x + 14 + i * 12}" cy="{y + 11}" r="3.2" fill="{c}"/>')
-    s.text(x + 58, y + 15, "wordwise-ai / prompt", "mono5", 10, C["muted"])
+    s.text(x + 58, y + 15, "altraeditor / studio", "mono5", 10, C["muted"])
     # code lines
     rng = random.Random(11)
     for i in range(int((h - 60) / 13)):
@@ -366,14 +366,14 @@ def review_demo(s, x, y, w, h):
     # findings panel
     px = x + w * .60
     s.rect(px, y + 32, w * .36, h - 52, 8, fill="#11151c", stroke=C["stroke"])
-    s.text(px + 10, y + 48, "OUTPUT", "mono5", 9, C["muted"])
+    s.text(px + 10, y + 48, "STATUS", "mono5", 9, C["muted"])
     s.add(f'<g style="animation:fade {cyc}s ease infinite">')
     s.rect(px + 10, y + 58, w * .26, 18, 6, fill=C["green"], extra='fill-opacity=".16"')
-    s.text(px + 16, y + 71, "generated", "mono5", 9.5, C["green"])
+    s.text(px + 16, y + 71, "local-only", "mono5", 9.5, C["green"])
     s.add("</g>")
     s.add(f'<g style="animation:fade {cyc}s ease 1.2s infinite">')
     s.rect(px + 10, y + 82, w * .26, 18, 6, fill=C["glow"], extra='fill-opacity=".16"')
-    s.text(px + 16, y + 95, "inserted", "mono5", 9.5, C["glow"])
+    s.text(px + 16, y + 95, "exported", "mono5", 9.5, C["glow"])
     s.add("</g>")
     # scan line
     s.add(f'<rect x="{x + 6}" y="{y + 26}" width="{w * .5}" height="2" fill="{C["ice"]}" fill-opacity=".5" style="animation:scan {cyc}s ease-in-out infinite"/>')
@@ -382,10 +382,10 @@ def review_demo(s, x, y, w, h):
 
 
 def review_steps(s, x, y, w):
-    """Three-stage content pipeline with check marks. Returns the next y."""
-    rows = (("prompt in editor", C["ice"], "ready"),
-            ("generate draft", C["green"], "streamed"),
-            ("publish post", C["glow"], "live"))
+    """Three-stage client-side editing pipeline with check marks. Returns the next y."""
+    rows = (("load media locally", C["ice"], "in-browser"),
+            ("edit timeline", C["green"], "60fps"),
+            ("export video", C["glow"], "no upload"))
     for i, (name, c, tag) in enumerate(rows):
         yy = y + i * 24
         s.add(f'<circle cx="{x + 7}" cy="{yy + 6}" r="7" fill="{c}" fill-opacity=".16"/>')
@@ -395,9 +395,9 @@ def review_steps(s, x, y, w):
     return y + len(rows) * 24
 
 
-def oss_wordwise(W):
-    label = ("wordwise-ai. A chat-like prompt box WordPress plugin for ad-hoc content generation. "
-             "Built with PHP, JavaScript, and WordPress.")
+def oss_altraeditor(W):
+    label = ("AltraEditor. An open-source, 100% client-side web video editor built as a privacy-first alternative to CapCut. "
+             "Powered by Next.js 16, React 19, and TypeScript.")
     wide = W > 500
 
     def draw(s, H):
@@ -409,22 +409,22 @@ def oss_wordwise(W):
         s.icon("branch", m, y - 12, 14, C["muted"])
         s.text(m + 20, y, "open source", "mono5", 11.5, C["muted"])
         lic = text_width("open source", "mono5", 11.5)
-        s.text(m + 34 + lic, y, "WordPress Plugin", "mono5", 11.5, C["ice"])
+        s.text(m + 34 + lic, y, "Web Video Editor", "mono5", 11.5, C["ice"])
         y += 36
-        s.text(m, y, "wordwise-ai", "ui7", 25 if wide else 22, C["text"])
+        s.text(m, y, "AltraEditor", "ui7", 25 if wide else 22, C["text"])
         y += 28
-        y = s.para(m, y, "A chat-like prompt box WordPress plugin for ad-hoc content generation directly inside your publishing workflow.", tw, "ui5", 15, C["text"], lh=1.42)
+        y = s.para(m, y, "AltraStudio is an open-source, 100% client-side web video editor built as a privacy-first alternative to CapCut.", tw, "ui5", 15, C["text"], lh=1.42)
         y += 4
-        y = s.para(m, y, "Designed to help writers and media teams draft, refine, and publish content faster without leaving WordPress.", tw, "ui", 13.5, C["body"], lh=1.5)
+        y = s.para(m, y, "All video processing happens directly in your browser—no cloud uploads, no tracking, powered by Next.js 16 and React 19.", tw, "ui", 13.5, C["body"], lh=1.5)
         y += 6
         if wide:
             fy = y
             s.text(m, fy + 8, "BUILT WITH", "mono5", 10, C["muted"], ls=1)
-            s.text(m, fy + 27, "PHP, JavaScript, WordPress", "ui5", 13, C["text"])
+            s.text(m, fy + 27, "TypeScript, Next.js 16, React 19", "ui5", 13, C["text"])
             y = fy + 46
-            s.text(m, y + 8, "WORKFLOW", "mono5", 10, C["muted"], ls=1)
-            s.text(m, y + 27, "wordwise-ai", "mono7", 13, C["glow"])
-            s.text(m + 96, y + 27, "ad-hoc AI content generation", "ui", 13, C["body"])
+            s.text(m, y + 8, "PRIVACY", "mono5", 10, C["muted"], ls=1)
+            s.text(m, y + 27, "AltraStudio", "mono7", 13, C["glow"])
+            s.text(m + 96, y + 27, "100% client-side editing", "ui", 13, C["body"])
             left_end = y + 48
             dx = 456
             dw = W - dx - 22
@@ -433,7 +433,7 @@ def oss_wordwise(W):
             end = max(left_end, my + 8)
         else:
             s.text(m, y + 8, "BUILT WITH", "mono5", 10, C["muted"], ls=1)
-            y = s.para(m, y + 27, "PHP, JavaScript, WordPress", tw, "ui5", 13, C["text"]) + 2
+            y = s.para(m, y + 27, "TypeScript, Next.js 16, React 19", tw, "ui5", 13, C["text"]) + 2
             dw = W - m - 16
             review_demo(s, m, y, dw, 190)
             y = review_steps(s, m, y + 204, dw)

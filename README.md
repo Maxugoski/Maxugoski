@@ -79,22 +79,24 @@ Portfolio: [maxugoski.github.io/Portfolio](https://maxugoski.github.io/Portfolio
 [![Last commit](https://img.shields.io/github/last-commit/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=f4a97f)](https://github.com/Maxugoski/AltraEditor/commits)
 [![Issues](https://img.shields.io/github/issues/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=23a55a)](https://github.com/Maxugoski/AltraEditor/issues)
 
-<p align="center">
-  <a href="https://github.com/Maxugoski/AltraEditor"><img src="./assets/oss-altraeditor.svg" width="420" alt="AltraEditor: 100% client-side web video editor built as a privacy-first alternative to CapCut."></a>
-  <a href="https://github.com/Maxugoski/bench-eval"><img src="./assets/oss-bencheval.svg" width="420" alt="BenchEval: simple-to-use, open-source LLM evaluation framework for unit testing LLM apps."></a>
-</p>
-
-<p align="center">
-  <b>AltraEditor:</b>
-  <a href="https://github.com/Maxugoski/AltraEditor/stargazers"><img src="https://img.shields.io/github/stars/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=89aacc" alt="AltraEditor Stars"></a>
-  <a href="https://github.com/Maxugoski/AltraEditor/issues"><img src="https://img.shields.io/github/issues/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=23a55a" alt="AltraEditor Issues"></a>
-  <a href="https://github.com/Maxugoski/AltraEditor/pulls"><img src="https://img.shields.io/github/issues-pr/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=f4a97f" alt="AltraEditor Pull Requests"></a>
-  <br>
-  <b>BenchEval:</b>
-  <a href="https://github.com/Maxugoski/bench-eval/stargazers"><img src="https://img.shields.io/github/stars/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=89aacc" alt="BenchEval Stars"></a>
-  <a href="https://github.com/Maxugoski/bench-eval/issues"><img src="https://img.shields.io/github/issues/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=23a55a" alt="BenchEval Issues"></a>
-  <a href="https://github.com/Maxugoski/bench-eval/pulls"><img src="https://img.shields.io/github/issues-pr/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=f4a97f" alt="BenchEval Pull Requests"></a>
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Maxugoski/AltraEditor"><img src="./assets/oss-altraeditor.svg" width="420" alt="AltraEditor: 100% client-side web video editor built as a privacy-first alternative to CapCut."></a>
+      <br><br>
+      <a href="https://github.com/Maxugoski/AltraEditor/stargazers"><img src="https://img.shields.io/github/stars/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=89aacc" alt="AltraEditor Stars"></a>
+      <a href="https://github.com/Maxugoski/AltraEditor/issues"><img src="https://img.shields.io/github/issues/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=23a55a" alt="AltraEditor Issues"></a>
+      <a href="https://github.com/Maxugoski/AltraEditor/pulls"><img src="https://img.shields.io/github/issues-pr/Maxugoski/AltraEditor?style=flat-square&labelColor=0e1116&color=f4a97f" alt="AltraEditor Pull Requests"></a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Maxugoski/bench-eval"><img src="./assets/oss-bencheval.svg" width="420" alt="BenchEval: simple-to-use, open-source LLM evaluation framework for unit testing LLM apps."></a>
+      <br><br>
+      <a href="https://github.com/Maxugoski/bench-eval/stargazers"><img src="https://img.shields.io/github/stars/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=89aacc" alt="BenchEval Stars"></a>
+      <a href="https://github.com/Maxugoski/bench-eval/issues"><img src="https://img.shields.io/github/issues/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=23a55a" alt="BenchEval Issues"></a>
+      <a href="https://github.com/Maxugoski/bench-eval/pulls"><img src="https://img.shields.io/github/issues-pr/Maxugoski/bench-eval?style=flat-square&labelColor=0e1116&color=f4a97f" alt="BenchEval Pull Requests"></a>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>Notable projects &amp; live repo stats</b></summary>
